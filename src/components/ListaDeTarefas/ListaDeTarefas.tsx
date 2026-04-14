@@ -7,7 +7,7 @@ export function ListaDeTarefas({ tarefas, onExcluir }) {
                     {tarefas.map((tarefa) => (
                         <li key={tarefa.id}>
                             <span>{tarefa.titulo}</span>
-                            <button onClick={onExcluir(tarefa.id)}>Excluir</button>
+                            <button onClick={ () => onExcluir(tarefa.id)}>Excluir</button>
                         </li>
                     ))}
                 </ul>
